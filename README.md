@@ -1,8 +1,8 @@
 <div align="center">
-  <a href="https://sport-up.io"><img src=".github/assets/sport-up.png" alt="Sport UP" width="128" /></a>
+  <a href="https://sport-up.io"><img src=".github/assets/sportup.png" alt="SPORT UP" width="128" /></a>
   <h1>Antd Weekly Calendar</h1>
   <p><strong>Un calendrier hebdomadaire élégant pour Ant Design. 📅</strong></p>
-  <p>Le planning des complexes sportifs de <a href="https://pro.sport-up.io">Sport UP Pro</a>, disponible comme composant React réutilisable.</p>
+  <p>Le planning des complexes sportifs de <a href="https://pro.sport-up.io">SPORT UP Pro</a>, disponible comme composant React réutilisable.</p>
   <p>
     <img src="https://img.shields.io/badge/licence-MIT-green?style=flat-square" alt="Licence MIT" />
     <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
@@ -76,45 +76,45 @@ export function MyCalendar() {
 
 ### `<WeeklyCalendar />`
 
-| Propriété | Type | Défaut | Description |
-| --- | --- | --- | --- |
-| `events` | `T[]` | – | Évènements à afficher. |
-| `onEventClick?` | `(event: T) => void` | – | Appelé au clic sur un évènement. |
-| `onSelectDate?` | `(date: Date) => void` | – | Appelé avec le premier jour de la semaine affichée, à chaque changement. |
-| `currentDate?` | `Date` | aujourd'hui | Semaine à afficher, suivie à chaque changement. |
-| `value?` | `Date` | – | Déprécié : utiliser `currentDate`. |
-| `filterComponent?` | `ReactNode` | – | Filtres affichés à côté du sélecteur de semaine. |
-| `filteredEventIds?` | `(string \| number)[]` | – | N'affiche que ces évènements quand la liste n'est pas vide. |
-| `hatchedZones?` | `HatchedZone[]` | – | Zones hachurées sous les évènements, chacune avec sa couleur de rayures et sa légende (voir ci-dessous). |
-| `nowIndicatorColor?` | `string` | – | Couleur du trait qui marque l'heure actuelle ; sans couleur, le trait n'est pas affiché. |
-| `weekends?` | `boolean` | `false` | Affiche le samedi et le dimanche. |
-| `headerSticky?` | `boolean` | `false` | Fixe l'en-tête au défilement. |
-| `usaCalendar?` | `boolean` | `false` | Fait commencer la semaine le dimanche. |
-| `eventTextColor?` | `string` | `white` | Couleur de texte par défaut des évènements. |
-| `eventBackgroundColor?` | `string` | `#36CFC9` | Couleur de fond par défaut des évènements. |
+| Propriété               | Type                   | Défaut      | Description                                                                                              |
+| ----------------------- | ---------------------- | ----------- | -------------------------------------------------------------------------------------------------------- |
+| `events`                | `T[]`                  | –           | Évènements à afficher.                                                                                   |
+| `onEventClick?`         | `(event: T) => void`   | –           | Appelé au clic sur un évènement.                                                                         |
+| `onSelectDate?`         | `(date: Date) => void` | –           | Appelé avec le premier jour de la semaine affichée, à chaque changement.                                 |
+| `currentDate?`          | `Date`                 | aujourd'hui | Semaine à afficher, suivie à chaque changement.                                                          |
+| `value?`                | `Date`                 | –           | Déprécié : utiliser `currentDate`.                                                                       |
+| `filterComponent?`      | `ReactNode`            | –           | Filtres affichés à côté du sélecteur de semaine.                                                         |
+| `filteredEventIds?`     | `(string \| number)[]` | –           | N'affiche que ces évènements quand la liste n'est pas vide.                                              |
+| `hatchedZones?`         | `HatchedZone[]`        | –           | Zones hachurées sous les évènements, chacune avec sa couleur de rayures et sa légende (voir ci-dessous). |
+| `nowIndicatorColor?`    | `string`               | –           | Couleur du trait qui marque l'heure actuelle ; sans couleur, le trait n'est pas affiché.                 |
+| `weekends?`             | `boolean`              | `false`     | Affiche le samedi et le dimanche.                                                                        |
+| `headerSticky?`         | `boolean`              | `false`     | Fixe l'en-tête au défilement.                                                                            |
+| `usaCalendar?`          | `boolean`              | `false`     | Fait commencer la semaine le dimanche.                                                                   |
+| `eventTextColor?`       | `string`               | `white`     | Couleur de texte par défaut des évènements.                                                              |
+| `eventBackgroundColor?` | `string`               | `#36CFC9`   | Couleur de fond par défaut des évènements.                                                               |
 
 ### Évènement
 
-| Champ | Type | Description |
-| --- | --- | --- |
-| `eventId` | `string` | Identifiant unique. |
-| `startTime` | `Date` | Début. |
-| `endTime` | `Date` | Fin. |
-| `title?` | `string \| null` | Titre. |
-| `location?` | `string \| null` | Lieu. |
-| `textColor?` | `string` | Couleur du texte, tout format CSS (`#f00`, `rgb(255,0,0)`, `red`…). |
-| `backgroundColor?` | `string` | Couleur de fond, tout format CSS. |
+| Champ              | Type             | Description                                                         |
+| ------------------ | ---------------- | ------------------------------------------------------------------- |
+| `eventId`          | `string`         | Identifiant unique.                                                 |
+| `startTime`        | `Date`           | Début.                                                              |
+| `endTime`          | `Date`           | Fin.                                                                |
+| `title?`           | `string \| null` | Titre.                                                              |
+| `location?`        | `string \| null` | Lieu.                                                               |
+| `textColor?`       | `string`         | Couleur du texte, tout format CSS (`#f00`, `rgb(255,0,0)`, `red`…). |
+| `backgroundColor?` | `string`         | Couleur de fond, tout format CSS.                                   |
 
 Tout champ supplémentaire de votre type `T` est transmis tel quel à `onEventClick`.
 
 ### Zone hachurée
 
-| Champ | Type | Description |
-| --- | --- | --- |
-| `key` | `string` | Identifiant stable de la zone. |
-| `color` | `string` | Couleur des rayures, tout format CSS. |
-| `periods` | `{ startTime: Date; endTime: Date }[]` | Plages hachurées. |
-| `legend?` | `ReactNode` | Libellé affiché dans la légende au-dessus de la grille ; sans libellé, la zone n'y figure pas. |
+| Champ     | Type                                   | Description                                                                                    |
+| --------- | -------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| `key`     | `string`                               | Identifiant stable de la zone.                                                                 |
+| `color`   | `string`                               | Couleur des rayures, tout format CSS.                                                          |
+| `periods` | `{ startTime: Date; endTime: Date }[]` | Plages hachurées.                                                                              |
+| `legend?` | `ReactNode`                            | Libellé affiché dans la légende au-dessus de la grille ; sans libellé, la zone n'y figure pas. |
 
 ## 🛠️ Développement local
 
@@ -124,7 +124,7 @@ npm run test:watch    # tests Vitest en continu
 npm run build:watch   # build Vite en continu
 ```
 
-Pour essayer une modification dans le back-office [Sport UP Pro](https://gitlab.com/sport-up-group/front/sportup-pro) avant publication :
+Pour essayer une modification dans le back-office [SPORT UP Pro](https://gitlab.com/sport-up.io/front/sportup-pro) avant publication :
 
 ```bash
 npm run build
@@ -134,12 +134,12 @@ cp -r ../antd-weekly-calendar/dist node_modules/@sportup/antd-weekly-calendar/di
 npm run dev
 ```
 
-| Commande | Rôle |
-| --- | --- |
-| `npm run build` | Build ES, UMD et types dans `dist/`. |
-| `npm test` | Tests Vitest avec couverture. |
-| `npm run typecheck` | Vérification TypeScript. |
-| `npm run lint` | ESLint. |
+| Commande            | Rôle                                 |
+| ------------------- | ------------------------------------ |
+| `npm run build`     | Build ES, UMD et types dans `dist/`. |
+| `npm test`          | Tests Vitest avec couverture.        |
+| `npm run typecheck` | Vérification TypeScript.             |
+| `npm run lint`      | ESLint.                              |
 
 ## 🤝 Contribuer
 
@@ -178,5 +178,5 @@ Basé sur le projet original [antd-weekly-calendar](https://github.com/yoavweber
 
 <div align="center">
   <br />
-  <sub>Fait avec ❤️ en France par l'équipe <a href="https://sport-up.io">Sport UP</a></sub>
+  <sub>Fait avec ❤️ en France par l'équipe <a href="https://sport-up.io">SPORT UP</a></sub>
 </div>

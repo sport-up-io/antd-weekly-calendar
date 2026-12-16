@@ -4,18 +4,18 @@
 
 include:
   # Templates CI⚡CD
-  # 📄 Documentation: https://gitlab.com/sport-up-group/sportup-templates
-  - project: sport-up-group/sportup-templates
+  # 📄 Documentation: https://gitlab.com/sport-up.io/sportup-templates
+  - project: sport-up.io/sportup-templates
     ref: main
     file: main.yml
   # Automatic Config Environment
   # Configue automaticly the environment from .env on develop, staging or tags
-  - project: sport-up-group/sportup-templates
+  - project: sport-up.io/sportup-templates
     ref: main
     file: config-env.yml
   # Version flow CI⚡CD : une seule branche main
   # MR → tests, main → build et tests, 🔖 Versioning → tag vX.Y.Z → publication npm
-  - project: sport-up-group/sportup-templates
+  - project: sport-up.io/sportup-templates
     ref: main
     file: version-flow.yml
 

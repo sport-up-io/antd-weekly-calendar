@@ -1,4 +1,4 @@
-title = "Sport UP Gitleaks Configuration"
+title = "SPORT UP Gitleaks Configuration"
 
 # Garde les règles par défaut : sans ce bloc, la config remplace tout et gitleaks ne détecte plus rien
 [extend]

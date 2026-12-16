@@ -3,7 +3,7 @@ trigger: glob
 globs: src/**/*.{ts,tsx}
 description: Contraintes de la librairie UI @sportup/antd-weekly-calendar.
 paths:
-  - "src/**/*.{ts,tsx}"
+  - 'src/**/*.{ts,tsx}'
 ---
 
 # Librairie @sportup/antd-weekly-calendar

@@ -1,31 +1,31 @@
 # @sportup/antd-weekly-calendar — Guide agents
 
 <!-- sportup-agents:bootstrap -->
-## Consignes Sport Up : à vérifier avant toute tâche
+## Consignes SPORT UP : à vérifier avant toute tâche
 
 1. Vérifier que `../sportup-agents/` existe (`./sportup-agents/` si la session est ouverte à la racine du workspace).
 2. S'il est absent : demander l'accord de l'utilisateur, puis cloner
-   `git clone https://gitlab.com/sport-up-group/sportup-agents.git ../sportup-agents`
+   `git clone https://gitlab.com/sport-up.io/sportup-agents.git ../sportup-agents`
    et lancer `npm run sync` dans `sportup-agents`. Demander ensuite de redémarrer la session pour charger skills et garde-fous.
 3. Si le clonage échoue (pas de réseau, pas d'accès GitLab, refus) : répondre aux seules questions de lecture ou d'explication du code.
-   Pour toute modification, répondre « Je n'ai pas accès aux consignes Sport Up (sportup-agents) : je ne peux pas traiter correctement cette demande. » et ne modifier aucun fichier.
+   Pour toute modification, répondre « Je n'ai pas accès aux consignes SPORT UP (sportup-agents) : je ne peux pas traiter correctement cette demande. » et ne modifier aucun fichier.
 <!-- /sportup-agents:bootstrap -->
 
 > Vue d'ensemble de l'écosystème : `../AGENTS.md`. Rules et skills : `.agents/`.
 
-Fork maintenu par Sport Up d'un calendrier hebdomadaire pour Ant Design, publié sur le registre GitLab et consommé par `sportup-pro` (agenda et calendrier des complexes). C'est le modèle des librairies UI partagées entre projets web.
+Fork maintenu par SPORT UP d'un calendrier hebdomadaire pour Ant Design, publié sur le registre GitLab et consommé par `sportup-pro` (agenda et calendrier des complexes). C'est le modèle des librairies UI partagées entre projets web.
 Stack : React 19, antd 6 et `@ant-design/icons` (peer dependencies), date-fns 4 et `@rc-component/picker` (dependencies), Vite 8 (mode librairie, formats `es` et `umd`), vite-plugin-dts, Vitest 5 et Testing Library, ESLint 10.
 
 ## Commandes
 
-| Commande | Effet |
-| --- | --- |
-| `npm run build` | `tsc` (vérification des types) puis bundle et déclarations dans `dist/`. |
-| `npm run build:watch` | Bundle en continu, pour tester dans `sportup-pro`. |
-| `npm test` | Tests et couverture (`coverage/lcov.info`, lu par SonarQube). |
-| `npm run test:watch` | Tests en mode watch. |
-| `npm run typecheck` | Types seuls. |
-| `npm run lint` | ESLint. |
+| Commande              | Effet                                                                    |
+| --------------------- | ------------------------------------------------------------------------ |
+| `npm run build`       | `tsc` (vérification des types) puis bundle et déclarations dans `dist/`. |
+| `npm run build:watch` | Bundle en continu, pour tester dans `sportup-pro`.                       |
+| `npm test`            | Tests et couverture (`coverage/lcov.info`, lu par SonarQube).            |
+| `npm run test:watch`  | Tests en mode watch.                                                     |
+| `npm run typecheck`   | Types seuls.                                                             |
+| `npm run lint`        | ESLint.                                                                  |
 
 Le bundle n'embarque aucun paquet npm : peer dependencies et dependencies sont externalisées par `vite.config.ts`.
 
